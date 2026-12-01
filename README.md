@@ -7,28 +7,29 @@
     src="https://raw.githubusercontent.com/bagusgiovani-sys/bagusgiovani-sys/output/pacman-contribution-graph.svg">
 </picture>
 
-💫 About Me: https://portfolio-giovani.vercel.app/
+## About me
 
-🔭 Currently building :
-* **TCS Coffee App** — A high-performance, real-time coffee commerce and interactive brewing companion platform. Engineered with lightning-fast reactive cart state machines, real-time inventory syncing via Supabase subscriptions, and hyper-optimized multi-step conversion funnels.
-* **Foody App** — A real-time restaurant discovery platform featuring advanced compound filtering arrays, responsive data visualizations, and geo-location bounding queries.
+I'm a product engineer and startup co-founder based in Jakarta (GMT+7), open to remote opportunities. I build thoughtful interfaces and full-stack applications with React, Next.js, TypeScript and Supabase. My background in business, teaching and robotics shapes how I turn practical problems into useful products.
 
-🚀 Shipped & Featured Projects :
-* **Sociality App** — A social networking platform featuring a robust 5-layer frontend state remediation architecture built to mitigate critical backend state synchronization bugs. Implements granular TanStack Query optimistic cache manipulation, custom decoupled event buses, and multi-layered localStorage-to-Redux hydration lifecycles.
-* **Movie App** — An immersive, API-driven media discovery platform featuring high-fidelity trailer streaming and persistent collection management. Implements asynchronous video stream embedding, dynamic categorization matrices, and a highly responsive client-side caching layer for instant favorites tab toggling and retrieval.
+🔭 **Currently building**
 
-👯 Open to collaborate on :
-Advanced web applications requiring bulletproof state architectures, complex offline/local persistence synchronization models, production-grade optimistic UI paradigms, or low-level performance rendering setups.
+- [**MoonByte Studio**](https://moon-byte.com/studio) — Co-founded an education startup and designed and built its responsive learning website. It features three selectable visual identities, theme-specific transitions, a filterable course catalog and interactive pricing.
+- [**Kode Nexus**](https://kode-nexus.vercel.app) — A solo-built academy workspace for scheduling, attendance, credits, learning journeys and teacher feedback. Built with Next.js and Supabase, with access controls and AI-assisted drafts. A local demo is available; live acceptance is pending.
+- **VanGio Code / Gryphon** — A personal TypeScript/Bun agent tool with specialized planning, coding and research roles, configurable schemas and model fallback. Live-provider continuation remains under validation.
 
-💬 Ask me about :
-* **State Remediation Layers** & Defensive Client-Side Engineering
-* **Optimistic UI Execution Sequences** (onMutate ➔ onError ➔ onSettled transactional caching)
-* **Parallel Exhaustive Cache Hydration Engine Architecture**
-* **High-Frame Rendering Optimization** (GPU-accelerated HTML5 Canvas vs DOM animations)
-* **Pixel-Perfect Figma-to-Code Implementation**
+🚀 **More projects**
 
-⚡ Fun fact :
-When a production-breaking backend regression started returning static, false session flags for user interaction data across our feed and detail routing, I didn't wait for a server patch. I engineered an independent, multi-layered caching and state virtualization engine that turned the client into the complete single source of truth, maintaining a flawless user experience across browser sessions.
+- [**TCS Coffee**](https://tcs-app-v1.vercel.app) — Ordering and loyalty for a coffee shop, with vouchers, QRIS checkout and a lightweight POS.
+- [**Baby Bloom**](https://baby-bloom-gio.vercel.app) — A bilingual baby-care tracker with offline logging, sync and private records.
+- [**Sociality**](https://sociality-app-by-gio.vercel.app) — An Instagram-inspired app where I handled inconsistent backend interaction state with Redux, local persistence and optimistic updates with rollback.
+
+🤝 **Open to collaborate on:** Product engineering, frontend experiences and full-stack applications with thoughtful design and useful interactions.
+
+💬 **Ask me about:** React and Next.js, frontend state, Supabase access controls, building from an operational problem, and teaching coding and robotics.
+
+⚡ **A bit more:** I previously founded a coffee business and now mentor coding and robotics teams. My team earned 1st Innovation Project and 1st Runner-Up at FLL Singapore 2026.
+
+🌍 Jakarta, Indonesia (GMT+7) · Remote-ready · [Portfolio](https://portfolio-giovani.vercel.app/)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/bagusgiovani) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/bagus-giovani-938627357) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bagusgiovani@gmail.com) 
